@@ -1,0 +1,21 @@
+{
+  "name": "troy-bingo-desktop",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Offline-capable Tauri Desktop Shop Cashier & TV Bingo Terminal for Troy Games",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 1420",
+    "tauri": "tauri",
+    "sync:sounds": "bash scripts/sync-sounds.sh"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.2.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.2.0",
+    "vite": "^6.0.0"
+  }
+}
